@@ -95,13 +95,17 @@ http://localhost:3000
 
 - Dashboard Admin: Buka http://localhost:3000/admin.
 
+- Karena ini sudah dideploy bisa langsung buka link ini untuk melihat hasil website
+  (https://toko-bukumu.up.railway.app) 
+
 
 clau
 ## Akun Default
 
 | Role  | Email               | Password   |
 |-------|---------------------|------------|
-| Admin | `admin@tokobuku.com` | `password` |
+| Admin | `admin@t
+okobuku.com` | `password` |
 | User  | *(daftar sendiri via `/auth/register`)* | — |
 
 ---
